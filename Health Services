@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CRL Bhopal Pathology Services</title>
+</head>
+<body>
+    <h1>CRL Bhopal Pathology Services</h1>
+    <p>Welcome to our pathology laboratory.</p>
+
+    <h2>Services</h2>
+    <ul>
+        <li>Biochemistry Tests</li>
+        <li>Immunoassay Tests</li>
+        <li>CBC & Hematology</li>
+        <li>Sample Collection</li>
+    </ul>
+
+    <h2>Contact</h2>
+    <p>Phone: +91 XXXXX XXXXX</p>
+</body>
+</html>
